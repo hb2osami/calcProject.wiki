@@ -4,9 +4,9 @@ To run the project clone or download the project
 
 Go to backend folder
 
-run : mvn instal
+run in cmd  : mvn install
 
-execute this command :  java-target calculator_rest_service-1.0-SNAPSHOT.jar
+execute this command :  java -jar  ./target/calculator_rest_service-1.0-SNAPSHOT.jar
 
 To test the client 
 Open Frontend/index.html and make your calculations
